@@ -1,0 +1,1137 @@
+
+Republic of the Philippines Western Mindanao State University College of Computing Studies
+Department of Information Technology Zamboanga City
+
+
+
+
+A Web and Mobile-Based On-Call Mechanic and Motorcycle Parts and Services Management System with GPS Integration
+
+
+In partial fulfillment of the requirements in IT 313 – Elective 3
+
+
+
+
+
+
+
+Submitted by: 
+Hassan, Ben-Aziz H.
+Hermino, Christian D.
+Moncada, Evann Luke F.
+Vallecer, Krizzia May S.
+Zamora, Renan F.
+
+
+Submitted to:
+
+Mr. Sherard Chris B. Banquerigo
+ Ms. Justine Ann Albay-Arip 
+Instructors
+
+
+
+Date of Submission: October 18, 2025
+
+Table of Contents
+Table of Contents
+Chapter 1 – Project Overview	4
+1.1 Product Overview	4
+1.2 Project Site	4
+1.3 Background of the Client	4
+1.4 Proposed Solution	5
+1.4.1 Product Summary	5
+1.4.2 List of Features	5
+Chapter 2 – The Company	6
+2.1. Company Profile	6
+2.2. Company Logo	6
+2.3. Company Vision	6
+2.4. Company Mission	6
+2.5. Company Goals	6
+2.6. Company Organizational Structure	7
+2.6.1. Overall, Team Structure	7
+2.6.2. Management Team	7
+2.6.3. Analysis and Design Team	7
+2.6.4. Development Team	8
+2.6.5. Testing Team	8
+2.6.6. Training Team	8
+2.7. Company Policy	9
+Meetings:	9
+Fundings:	9
+Penalties:	9
+Expulsion/Removal:	9
+2.8. Company Agreement	10
+2.9. Client Agreement	11
+Chapter 3 – Project Plan and Schedule	12
+3.1. Action Plan	12
+3.2. Work Breakdown Structure	19
+3.3. Network Diagram	19
+3.4. Milestones and Deliverables	23
+Chapter 4 – Project Cost	27
+4.1. Cost of Project Resources	27
+4.1.1. Effort Cost	27
+4.1.2. Hardware Cost	27
+4.1.3. Software Cost	27
+4.1.4. Miscellaneous Cost	28
+4.1.5. Overall Cost	28
+4.2. Return-On-Investment	28
+4.3. Intangible Benefits	29
+Chapter 5 – Project Feasibility	30
+5.1 Candidate Solution Matrix	30
+5.2 Technology Gap Analysis	31
+5.3 Feasibility Study	32
+5.3.1. Operational Feasibility	32
+5.3.2. Technical Feasibility	33
+5.3.3. Schedule Feasibility	33
+5.3.4. Economic Feasibility	34
+5.3.5. Cultural Feasibility	37
+5.3.6. Legal Feasibility	37
+5.4 Feasibility Analysis Matrix	37
+
+List of Tables:
+Table 1: Action Plan	12
+Table 2: Network Diagram	19
+Table 3: Milestones and Deliverables	23
+Table 4: Effort Cost	27
+Table 5: Hardware Cost	27
+Table 6:Software Cost	27
+Table 7:Miscellaneous Cost	28
+Table 8: Overall Cost	28
+Table 9: Development Cost	28
+Table 10: Operational Cost	28
+Table 11: Candidate Solution Matrix	30
+Table 12: Technology Gap Analysis	31
+Table 13: Common Unique characteristics	32
+Table 14: Effort Cost	34
+Table 15:  Hardware Cost	34
+Table 16: Software Cost	34
+Table 17: Miscellaneous Cost	35
+Table 18: overall cost	35
+Table 19: Tangible Benefits	35
+Table 20:Development Cost	36
+Table 21:Operational Cost	36
+Table 22: Feasibility Analysis Matrix	37
+
+
+List of Figures:
+Figure 1: Company Logo	6
+Figure 2: Team Structure	7
+Figure 3:Management Team	7
+Figure 4: Analysis and Design Team	7
+Figure 5:Development Team	8
+Figure 6: Testing Team	8
+Figure 7: Training Team	8
+Figure 8: WBS	19
+Figure 9: Phase-1 Network Diagram	21
+Figure 10: Phase -2 Network Diagram	21
+Figure 11: Phase 3- 6 Network Diagram	22
+Figure 12: Gantt Chart	26
+
+
+Chapter 1 – Project Overview
+
+
+1.1.Product Overview
+
+3VM Enterprises is a motorcycle repair and parts shop located in Governor Alvarez Street, Sitio Buenavista, Zamboanaga City, Zamboanga del Sur. The shop provides riders with reliable repair services such as engine check-ups, oil changes, tire and battery replacements, and accessory installations. It also offers a variety of motorcycle parts and essentials, including chains, sprockets, spark plugs, lubricants, and safety gear. By combining repair services with parts availability, 3VM Enterprises serves as a convenient and trusted stop for motorcycle owners in the area.
+
+Regardless of consistent services and product sales every day, the automotive shop has not yet reached its highest potential when it comes to magnetizing clients or customers. As well as for customers, they are hesitant to ask for some spare parts and some don’t know that they have the parts most customers need. This leads to giving hassle to customers and consumes most of their time looking for parts in shops one by one. This issue impacts not just on the client time being consumed but also the effectiveness of the shop products, mechanics, services etc.
+
+The GPS-Enabled Web and Mobile On-Call Mechanic and Motorcycle Parts System helps riders quickly find nearby mechanics and replacement parts, especially in urgent situations. Accessible on web and mobile devices, it employs GPS for live location tracking, features automated inventory management for stores, and enhances accessibility to job opportunities for mechanics. In conclusion, it improves customer ease, increases shop productivity, and supports road safety in the neighborhood
+
+1.2.Project Site
+
+The project will be implemented at 3VM Enterprises in Governor Alvarez Street, Sitio Buenavista, Zamboanaga City, Zamboanga del Sur. The shop offers motorcycle repair services (engine check-ups, oil changes, tire/battery replacement, accessory installation) and sells essential parts and safety gear. 
+
+Currently, operations are done manually, causing delays in locating mechanics and checking parts availability. The proposed system will streamline service requests, improve inventory management, and use GPS to connect customers with the nearest mechanic. This will enhance customer convenience, boost shop efficiency, and ensure faster emergency response.
+
+1.3.Background of the Client
+
+The owners of 3VM Enterprises are Mr. Romel E. Galo and Mrs. Glorme Bucoy, born on June 20, 1989, and March 7, 1993, respectively. Mr. Galo graduated from a University in Zamboanga City with a degree in BS Criminology and is currently working at the Zamboanga City Police Station, whereas Mrs. Bucoy, his wife, completed her education at Ubay Labason National High School in Zamboanga Del Norte. 
+
+Even with limited experience in the automotive sector, they established their automotive company on August 18, 2016, naming it 3VM Enterprises, which is located in Catumbal, Cabaluay, Zamboanga City, Zamboanga del Sur. Their business grew quickly, leading them to open a second location on August 1, 2021, in a previously existing automotive shop they acquired and renamed after their business, found on Governor Alvarez Street, Sitio Buenavista, Zamboanga City, Zamboanga del Sur. Additional branches followed, with one opening on January 18, 2024, along Boalan Highway, Zamboanga City, and another opening on July 18, 2024, located at Veterans Avenue Extension in Tetuan, Zamboanga City.
+1.4.Proposed Solution
+1.4.1.Product Summary
+This system is made to help motorcycle riders get quick and reliable repair services whenever they need them. Using a simple app or website, riders can find the nearest mechanic, track their arrival, and check if the parts they need are available. It also helps shops manage their spare parts and gives mechanics more job opportunities. In short, it connects riders, mechanics, and shops in one place to make repairs faster, easier, and stress-free.
+
+1.4.2.List of Features
+For Customers 
+
+●User Account Creation & Profile 
+●On-Call Mechanic Request 
+●GPS-Based Mechanic Finder 
+●Real-Time Tracking 
+●Spare Parts Availability 
+●Online Ordering of Parts 
+●Service History 
+●Notifications & Alerts 
+●Online Booking/Reservation 
+
+For Mechanics
+
+●Mechanic Registration & Profile 
+●Service Request Management 
+●GPS Navigation
+●Job Tracking 
+●Earnings Dashboard 
+●Ratings & Reviews 
+
+For Shops / Business Owners
+ 
+●Shop/Inventory Management 
+●Automated Low-Stock Alerts 
+●Sales & Order Management 
+●Reports & Analytics 
+●Service Request Monitoring 
+
+For Admin 
+
+●User Management 
+●System Monitoring 
+●Reports & Analytics 
+●Notifications Management
+
+
+Chapter 2 – The Company
+
+2.1. Company Profile
+Veyzion is a software development company founded in August 2025 by five dedicated students from the Department of Information and Technology, College of Computing Studies, Western Mindanao State University. The company is committed to delivering innovative, secure, efficient, and reliable software solutions that empower businesses and communities to adapt, grow, and succeed in an ever-evolving digital landscape.
+The name Veyzion comes from the words “Vision” and “Innovation.” Vision represents the company’s forward-thinking mindset and ability to see beyond present challenges, while Innovation reflects its passion for creating cutting-edge solutions that make a meaningful impact. Together, Vision and Innovation embody Veyzion’s identity as a technology-driven company that transforms ideas into reality, building smarter, safer, and more sustainable systems for the future.
+
+
+2.2. Company Logo
+
+
+Figure I: The Veyzion Logo
+The Veyzion logo represents the company’s core identity of vision and innovation. The bold, modern typography reflects strength, professionalism, and reliability, while the abstract arrow-shaped emblem above the name symbolizes progress, forward-thinking, and technological advancement. Its clean, geometric design forms a subtle “V”, reinforcing the brand’s identity and focus on delivering impactful solutions.
+Together with the tagline “Where Vision Meets Innovation,” the logo captures Veyzion’s mission to create smarter, sustainable, and future-ready systems. Every element embodies the company’s drive to transform bold ideas into reality, empowering businesses and communities to stay ahead in an ever-changing digital world.
+
+2.3.Company Vision
+By the end of this school year, Veyzion aims to be recognized for delivering innovative, impactful, and user-friendly software solutions that exceed client expectations. We strive to build a strong reputation for producing high-quality, reliable, and future-ready systems while fostering a culture of collaboration, creativity, and continuous innovation. Our goal is not only to solve problems but also to inspire businesses, communities, and individuals to embrace the limitless possibilities of technology and drive progress in the digital era
+
+2.4.Company Mission
+Veyzion’s mission is to develop and deliver high-quality, innovative, and user-friendly software solutions that effectively address real-world client needs while ensuring their utmost satisfaction. Through vision, creativity, and collaboration, we foster a culture of innovation, adaptability, and continuous growth, ensuring that every project reflects our dedication to excellence, reliability, and building lasting client trust.
+
+2.5.Company Goals
+Finish all projects on time while meeting the required quality standards.
+Deliver effective solutions that ensure client satisfaction and go beyond expectations.
+Use innovative ideas and approaches to solve real-world problems.
+Maintain good relationships with clients through clear communication, honesty, and reliability.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2.6. Company Organizational Structure
+
+2.6. 1. Overall Team Structure
+
+
+
+2.6. 2. Management Team
+
+
+
+
+2.6. 3. Analysis and Design Team
+
+
+
+2.6. 4. Development Team
+
+Figure V: The Veyzion Development Team
+
+2.6. 5. Testing Team
+
+
+
+
+2.6. 6. Training Team
+3. 
+
+
+
+
+
+2.6. 7. Documentation Team
+Figure VIII: The Veyzion Documentation Team
+
+2.7.Company Policy
+2.7.1.Meetings / Work Ethics
+
+Veyzion company meetings will be held at an agreed time and place depending on the team’s availability.
+The Project Manager will prepare a weekly schedule for meetings and tasks, meaning there will be no fixed or permanent meeting days. Schedules will vary based on the week’s priorities.
+Members who cannot attend a meeting must notify the Project Manager as soon as possible before the meeting starts.
+In the absence of the Project Manager, the Archivist will serve as the Officer-in-Charge.
+All members are required to check the group messenger chat regularly and must acknowledge messages or instructions using a reaction or reply.
+All tasks must strictly follow assigned due dates. Any expected delays must be reported to the Project Manager immediately
+Tasks must be completed before the set deadline. In case of an expected delay, the Project Manager must be notified immediately and will review the task before approving any extension.
+During working hours, discussing irrelevant topics, playing games, using phones for non-work purposes, smoking, or drinking alcoholic beverages is strictly prohibited.
+
+2.7.2.Funding
+
+There will be no fixed daily contributions
+Contributions will only be collected when necessary, and the amount will be agreed upon by all members beforehand.
+All collected funds from members are non-refundable.
+Any unused funds from a specific contribution will be returned equally to all members unless agreed to be kept for future use.
+All financial transactions must be properly documented and recorded for transparency.
+Funds are to be used only for IT ELECTIVE 3 related purposes only
+
+2.7.3.Penalties
+
+Late for meetings or official activities: ₱20.00 fine.
+Being absent on meetings will incur a ₱50.00 fine, except in cases of emergencies or valid reasons.
+Late beyond the first hour in other official activities: ₱10.00 additional fine for every succeeding hour.
+Delayed task submissions: Instead of a fine, the member will be assigned an additional workload related to the project.
+Violation of any rule: ₱10.00 fine per rule violated.
+All penalty collections will be added to the company’s funds.
+
+2.7.4.Attendance, Removal, and Expulsion
+
+No absences are allowed during IT Elective 3 scheduled classes, except in cases of emergency with valid proof. The Project Manager must be informed beforehand.
+3 absences in scheduled meetings = warning.
+4 absences in any official company activity = disciplinary action.
+5 absences in scheduled meetings = removal from the group.
+3 neglected duties = automatic expulsion without prior notice
+
+2.7.5.Company Agreement
+
+
+
+
+
+CONTRACT OF AGREEMENT
+
+We, the undersigned, hereby understood and abide the rules and regulations, policies, and penalties set by the VEYZION Company. Signed this September 04, 2025 at the College of Computing Studies, Western Mindanao State University, Normal Road, Baliwasan, Zamboanga City, Philippines, 7000.
+
+
+
+
+
+
+		Moncada, Evann Luke F. 		Zamora, Renan F.	       	Hassan, Ben-Aziz H.
+		       Project manager			Chief Developer	      Quality Assurance Engineer
+
+	
+
+	
+		Vallecer, Krizzia May S.					             Hermino, Christian J.
+		      UI/UX Designer						   		Archivist
+
+
+Noted by:
+
+
+
+
+Mr. Sherard Chris B. Banquerigo 				        Ms. Justine Ann Albay-Arip
+ Instructor 							         Instructor
+
+
+
+
+
+2.9 Client Agreement
+Client Agreement Form
+
+Organization Name:	WESTERN MINDANAO STATE UNIVERSITY ILS- ELEMENTARY
+Organization Address:	Normal Road,Baliwasan Zamboanga City
+	
+Project Working Title:	WMSU ILS-Elementary Department: Automated Grades Portal and Students Attendance using QR Code
+
+Project Description:	This system is a student portal designed to make the management of WMSU ILS  Elementary school records easier and more organized. Instead of using manual or paper-based processes, all important information, such as grades and attendance will be stored digitally.
+
+Developer (Students)
+1.Hassan Ben-Aziz H.
+2.Hermino, Christan D.
+3.Moncada, Evann Luke F.
+4.Vallecer, Krizia Mae S.
+5.Zamora, Renan F.
+
+The undersigned hereby agreed to be their client and provide the necessary information and support to the above students to carry out an information system development project for our organization from the 1st Semester S.Y 2021 – 2022 to 2nd Semester S.Y. 2021 – 2022 following the academic year of Western Mindanao State University.
+
+The Client (Top-Management Member of the Organization):
+
+Signature: 	
+
+
+
+Name of the Client:	Mr. Romel E. Galo
+Designation:	Store Owner
+Office:	3VM Enterprises
+Email:	N/A
+Contact Number:	09088670978
+
+The Contact Person (Top-Management Member or Employee of the Organization):
+Signature: 	
+
+
+
+Name of the Person:	Evann Luke F. Moncada
+Designation:	Project Manager
+Office:	Western Mindanao State University(Student)
+Email:	evannfrancisco@gmail.com
+Contact Number:	09673890444
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Veyzion
+A Web and Mobile-Based On-Call Mechanic and Motorcycle Parts and Services Management System with GPS Integration
+
+Activity	Time Estimates	Required Resources	Dependencies	Person-in-Charge
+#		Duration	Start	End			
+Phase 1 – Planning
+1.1	Create a company	1 Day	Aug. 12, 2025	Aug. 12, 2025	Internet, laptop, Google Docs	-	Moncada
+1.2	Design a company logo	1 Day	Aug. 20, 2025	Aug. 20, 2025	Internet, laptop, Canva	1.1	Moncada
+1.3	Define company mission, vision, and goals	1 Day	Aug. 20, 2025	Aug. 20, 2025	Internet, laptop,
+Google Docs	1.1	Moncada, Hermino
+1.4	Define company organizational structure	1 Day	Aug. 20, 2025	Aug. 20, 2025	Internet, laptop, Google Docs	1.1	Moncada
+1.5	Define company policies and penalties	1 Day	Aug. 20, 2025	Aug. 20, 2025	Internet, laptop, Google Docs	1.4	Moncada, Hermino, Zamora, Vallecer, Hassan
+1.6	Establish and promote company	10 Days	Aug 12, 2025	Aug 21, 2025	Documentation	1.5	Vallecer, Hassan, Moncada
+1.7	Close a deal with a client	1 Day	Aug. 22, 2025	Aug. 22, 2025	Proposal Documentation	1.6	Moncada, Hassan, Vallecer
+1.8	Create project action plan	4 Days	Sep 9, 2025	Sep 12,2025	Internet, laptop, Google Docs	1.7	Moncada
+1.9	Determine project milestones and deliverables	4 Days	Sep 9, 2025	Sep 12,2025	Internet, laptop,
+Google Docs	1.7	Moncada
+1.10	Create workbreakdown structure	11 Days	Sep 16, 2025	Sep 27, 2025	Internet, Laptop	1.8	Moncada, Hermino
+1.11	Create an online project board	11 Days	Sep 16, 2025	Sep 27, 2025	Internet, laptop, Trello	1.8	Hassan, Zamora
+1.12	Create an online Gantt Chart	11 Days	Sep 16, 2025	Sep 27, 2025	Internet, laptop,
+Zoho Project	1.8	Hassan, Vallecer, Zamora
+1.13	Create Activity Network Diagram	11 Days	Sep 16, 2025	Sep 27, 2025	Internet, laptop,	1.8	Moncada
+1.14	Determine project critical path and slack time	3 Days	Sept. 29, 2025	Oct 1, 2025	Internet, Laptop	1.10	Moncada, Hermino, Hassan, Vallecer, Zamora
+
+
+
+1.15	Collate project documentation for Phase 1	3 Days	Sept. 29, 2025	Oct 1, 2025	Internet, Laptop	1.15	Moncada, Hermino, Hassan, Vallecer, Zamora
+Phase 2 – Analysis
+2.1	Identify data collection method	3 Days	Oct 2, 2025	Oct 4, 2025	Internet, Laptop, Ms Word	-	Vallecer, Hassan
+
+2.2	Conduct initial data gathering	3 Days	Oct 2, 2025	Oct 4, 2025	Internet, Laptop, Interview	2.1	Vallecer, Hassan
+
+2.3	Transcribe and analyze collected data	3 Days	Oct 2, 2025	Oct 4, 2025	Internet, Laptop,
+Ms Word	2.2	Hermino, Moncada, Vallecer, Hassan, Zamora
+
+2.4	Propose initial solution for the project	1 Day	Oct 6, 2025	Oct 6, 2025	Internet, Laptop, Ms Word	2.3	Vallecer, Hassan, Moncada
+
+2.5	Determine project cost	1 Day	Oct 7, 2025	Oct 7, 2025	Internet, Laptop, Ms Word	2.4	Vallecer, Hassan
+
+2.6	Conduct feasibility study	2 Days	Oct 7, 2025	Oct 8, 2025	Internet, Laptop,
+Ms Word	2.4	Vallecer, Hassan
+
+2.7	List initial project requirements	1 Days	Oct 9, 2025	Oct 9, 2025	Internet, Laptop, Ms Word	2.6	Vallecer, Hassan
+
+2.8	Determine hardware requirements	3 Days	Oct 10, 2025	Oct 13, 2025	Internet, Laptop, Ms Word	2.7	Zamora, Moncada
+
+2.9	Determine software requirements	3 Days	Oct 10, 2025	Oct 13, 2025	Internet, Laptop,
+Ms Word	2.7	Zamora, Moncada
+
+2.10	Determine network requirements	3 Days	Oct 10, 2025	Oct 13, 2025	Internet, Laptop, Ms Word	2.7	Zamora, Moncada
+
+2.11	Determine database requirements	3 Days	Oct 10, 2025	Oct 13, 2025	Internet, Laptop, SQL	2.7	Zamora, Moncada
+
+2.12	Identify software specifications	3 Days	Oct 14, 2025	Oct 16, 2025	Internet, Laptop,
+Ms Word	2.11	Zamora, Moncada
+
+2.13	List product features	3 Days	Oct 14, 2025	Oct 16, 2025	Internet, Laptop, Ms Word	2.11	Vallecer, Hassan
+
+2.14	List product attributes	3 Days	Oct 14, 2025	Oct 16, 2025	Internet, Laptop, Ms Word	2.11	Vallecer, Hassan
+
+2.15	Create product mockups	10 Days	Oct 17, 2025	Oct 28, 2025	Internet, Laptop,
+Figma	2.14	Vallecer, Hassan
+
+2.16	Finalize documentation for Phase II	5 days	Oct 29,2025	Nov 5, 2025	Internet, Laptop, Google docs	2.15	Hermino, Moncada, Vallecer, Hassan, Zamora
+
+
+
+Phase 3 – Design
+3.1	Determine system architecture	3 Days	Nov 6, 2025	Nov 8, 2025	Internet, Laptop, Figma	-	Moncada, Vallecer, Hassan, Zamora
+3.2	Create business use case	2 Days	Nov 10,2025	Nov 11, 2025	Internet, Laptop, Figma	3.1	Vallecer, Hassan
+3.3	Create context and data flow diagram	2 Days	Nov 12, 2025	Nov 13, 2025	Internet, Laptop,
+Figma	3.2	Vallecer, Hassan
+3.4	Design system models	4 Days	Nov 14, 2025	Nov 18, 2025	Internet, Laptop, Figma	3.3	Zamora, Moncada
+
+3.5	Design user interface	7 Days	Nov 19, 2025	Nov 26, 2025	Internet, Laptop, Figma	3.4	Vallecer, Hassan
+3.6	Create product prototype	10 Days	Nov 27, 2025	Dec 9, 2025	Internet, Laptop,
+Figma	3.5	Moncada, Vallecer, Hassan, Zamora
+3.7	Finalize documentation for Phase III	4 Days	Dec 10, 2025	Dec 13, 2025	Internet, Laptop, Google Docs	3.6	Hermino, Moncada, Vallecer, Hassan, Zamora
+Phase 4 – Coding
+4.1	Write System Module 1 - Login Management	5 Days	Jan 5, 2026	Jan 9, 2026	Internet, laptop, Vs Code, SQL	-	Zamora, Moncada
+
+4.2	Write System Module 2 – Appointment	5 Days	Jan 10, 2026	Jan 15, 2026	Internet, laptop, Vs Code, SQL	4.1	Zamora, Moncada
+
+4.3	Write System Module 3 – Customization	10 Days	Jan 16, 2026	Jan 28, 2026	Internet, laptop,
+Vs Code, SQL	4.2	Zamora, Moncada, Hermino
+
+4.4	Get feedback from a consultant 1	1 Day	Jan 29, 2026	Jan 29, 2026	Personal Meeting	4.3	Zamora, Moncada, Hassan
+
+4.5	Debug, fix bugs, and update modules	6 Days	Jan 30, 2026	Feb 6, 2026	Internet, laptop, Vs Code, SQL	4.4	Zamora, Moncada, Hassan
+4.6	Write System Module 4 – Rental and Repair	7 Days	Feb 7, 2026	Feb 14, 2026	Internet, laptop, Vs Code, SQL	4.5	Zamora, Moncada, Hassan
+
+4.7	Write System Module 5 – Order Tracking	3 Days	Feb 16, 2026	Feb 19, 2026	Internet, laptop,
+Vs Code, SQL	4.6	Zamora, Moncada, Hassan
+
+4.8	Write System Module 6 – Inventory and Management	10 Days	Feb 20, 2026	March 5, 2026	Internet, laptop, Vs Code, SQL	4.7	Zamora, Moncada, Hermino, Hassan, Vallecer
+4.9	Write System Module 7 – Order Management	7 Days	March 6, 2026	March 12,
+2026	Internet, laptop, Vs Code, SQL	4.8	Zamora, Moncada, Hermino
+
+4.10	Integrate System Modules	5 Days	March 13,	March 18,	Internet, laptop,	4.9	Zamora, Moncada, Hassan
+
+
+
+
+			2026	2026	Vs Code		
+4.11	Get feedback from a consultant 2	1 Day	March 19,
+2026	March 19,
+2026	Personal Meeting	4.10	Zamora, Moncada, Hassan, Hermino
+
+4.12	Debug, fix bugs, and update modules	3 Days	March 21,
+2026	March 24,
+2026	Internet, laptop, Vs Code, SQL	4.11	Hermino, Moncada, Vallecer, Hassan, Zamora
+
+4.13	Conduct unit testing	4 Days	March 25,
+2026	March 28,
+2026	Internet, laptop	4.12	Hassan, Hermino
+
+4.14	Finalize product design and coding	3 Days	March 29,
+2026	March 31,
+2026	Internet, laptop	4.13	Hassan, Hermino
+
+Phase 5 – Testing
+5.1	Create testing plan	2 Days	April 1, 2026	April 2, 2026	Internet, laptop	-	Zamora, Moncada, Hassan, Hermino
+5.2	Create test cases	2 Days	April 3, 2026	April 4, 2026	Internet, laptop	5.1	Zamora, Moncada, Hassan, Hermino
+5.3	Develop Testing Server	1 Day	April 6, 2026	April 6, 2026	Internet, Laptop	5.2	Zamora, Moncada, Hassan
+
+5.4	Conduct alpha testing	2 Days	April 7, 2026	April 8, 2026	Internet, laptop, VS code	5.3	Zamora,Moncada, Hassan, Hermino
+5.5	Conduct beta testing	5 Days	April 10, 2026	April 15, 2026	Internet, laptop, VS code	5.4	Clients
+5.6	Fix system errors	3 Days	April 16, 2026	April 18, 2026	Internet, laptop,
+VS code	5.5	Zamora, Moncada, Hassan
+5.7	Conduct software/product attributes testing	2 Days	April 19, 2026	April 20, 2026	Internet, laptop, VS code	5.6	Zamora, Moncada, Hassan, Hermino
+5.8	Conduct user acceptance testing	2 Days	April 21, 2026	April 22, 2026	Internet, laptop, VS code	5.7	Hassan, Hermino, Moncada, Vallecer, Zamora
+5.9	Create migration plan	4 Days	April 23, 2026	April 26, 2026	Internet, laptop,
+VS code	5.8	Zamora, Moncada, Hassan
+5.10	Deploy system/product to client’s site	1 Days	April 27, 2026	April 27, 2026	Internet, Laptop	5.9	Zamora, Moncada, Hassan
+Phase 6 - Maintenance
+6.1	Create product manual	2 Days	April 28, 2026	April 29, 2026	Laptop, Printed Document	-	Hassan, Hermino, Moncada, Vallecer, Zamora
+6.2	Gather and analyze customer feedback	2 Days	April 30, 2026	May 2, 2026	Survey	6.1	Hassan, Hermino, Moncada, Vallecer, Zamora
+6.3	Perform corrective maintenance	2 Days	May 4, 2026	May 5, 2026	Internet, laptop, VS code	6.2	Hassan, Hermino, Moncada, Vallecer, Zamora
+6.4	Perform perfective maintenance	2 Days	May 6, 2026	May 7, 2026	Internet, laptop, VS code	6.3	Hassan, Hermino, Moncada, Vallecer, Zamora
+
+
+
+6.5	Perfom adaptive maintenance	2 Days	May 8, 2026	May 11, 2026	Internet, laptop, VS code	6.4	Hassan, Hermino, Moncada, Vallecer, Zamora
+6.6	Finalize project documentation	4 Days	May 12, 2026	May 15, 2026	Internet, laptop, Documentation	6.5	Hermino, Moncada, Vallecer, Hassan, Zamora
+6.7	Turn-over project to client and close the project	1 Days	May 16, 2026	May 16, 2026	Internet, laptop,
+VS code, Documentation	6.6	Hassan, Hermino, Moncada, Vallecer, Zamora
+
+Note: The number of phases and activities varies depending on the selected software process model.
+
+
+3.2 Work Breakdown Structure
+3.3 Network Diagram
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.4 Milestones and Deliverables
+
+
+
+
+
+Phase	Milestones	Deliverables
+
+Phase 1 - Planning
+1.1	Create a company	Company profile document
+1.2	Design a company logo	Official Company logo
+1.3	Define company mission, vision, and goals	Company Mission, Vision, Goals
+1.4	Define company organizational structure	Organization role on company
+1.5	Define company policies and penalties	Policy and Penalty Guidelines
+1.6	Establish and promote company	Project Proposal Letter & Cover Letter
+1.8	Create project action plan	Project action plan document
+1.9	Determine project milestones and deliverables	Milestone & Deliverables list
+1.10	Create work breakdown structure	WBS chart/document
+1.11	Create an online project board	Trello online project tracking board
+1.12	Create Repository	GitHub Repository
+1.13	Create an online Gantt Chart	Gantt chart schedule
+1.14	Create Activity Network Diagram	Activity Network Diagram
+1.15	Determine project critical path and slack time	Critical Path Analysis Report
+1.16	Collate project documentation for Phase 1	Resource allocation sheet & task
+assignment
+Phase 2 – Analysis
+2.1	Identify data collection method	Data Collection Method Report
+2.2	Conduct initial data gathering	Data Gathering Results
+2.3	Transcribe and analyze collected data	Data Analysis Report
+2.4	Propose initial solution for the project	Initial Solution Proposal
+2.5	Determine project cost	Cost Estimation Report
+2.6	Conduct feasibility study	Feasibility Study Document
+2.7	List initial project requirements	Initial Requirements List
+2.8	Determine hardware requirements	Hardware Requirements Report
+2.9	Determine software requirements	Software Requirements Report
+2.10	Determine network requirements	Network Requirements Report
+2.11	Determine database requirements	Database Requirements Report
+2.12	Identify software specifications	Software Specification Document
+2.13	List product features	Product Features List
+2.14	List product attributes	Product Attributes List
+2.15	Create product mockups	Product Mockups (Figma & miro.com)
+2.16	Finalize documentation for Phase II	Phase II Documentation File
+Phase 3 - Design
+3.1	Determine system architecture	System Architecture Document
+3.2	Create business use case	Business Use Case Diagram
+3.3	Create context and data flow diagram	Context Diagram & DFD
+3.4	Design system models	System Models
+3.5	Design user interface	UI Design (Figma)
+3.6	Create product prototype	Product Prototype (Figma)
+3.7	Finalize documentation for Phase III	Phase III Documentation File
+Phase 4 - Coding
+4.1	Write System Module 1 – Login Management	Login Management Module
+4.2	Write System Module 2 – Appointment	Appointment Module
+
+
+
+4.3	Write System Module 2 – Customization	Customization Module
+4.4	Get feedback from a consultant 1	Consultant 1 Feedback Report
+4.5	Debug, fix bugs, and update modules	Debugging & Fix Reports
+4.6	Write System Module 4 – Rental & Repair	Rental & Repair Module
+4.7	Write System Module 5 – Order Tracking	Order Tracking Module
+4.8	Write System Module 6 – Inventory &
+Management	Inventory & Management Module
+4.9	Write System Module 7 – Order Management	Order Management Module
+4.10	Integrate System Modules	Integrated System
+4.11	Get feedback from a consultant 2	Consultant 2 Feedback Report
+4.12	Debug, fix bugs, and update modules (final
+round)	Debugging & Fix Reports
+4.13	Conduct unit testing	Unit Testing Report
+4.14	Finalize product design and coding	Final Product Source Code &
+Documentation
+		
+Phase 5 - Testing
+5.1	Create testing plan	Testing Plan
+5.2	Create test cases	Test Cases Document
+5.3	Develop testing server	Testing Server Setup
+5.4	Conduct alpha testing	Alpha Testing Report
+5.5	Conduct beta testing	Beta Testing Report
+5.6	Fix system errors	Error Fix Report
+5.7	Conduct software/product attributes testing	Attributes Testing Report
+5.8	Conduct user acceptance testing	User Acceptance Testing Report
+5.9	Create migration plan	Migration Plan
+5.10	Deploy system/product to client’s site	Deployed System
+Phase 6 - Maintenance
+6.1	Create product manual	Product Manual
+6.2	Gather and analyze customer feedback	Customer Feedback Report
+6.3	Perform corrective maintenance	Corrective Maintenance Log
+6.4	Perform perfective maintenance	Perfective Maintenance Log
+6.5	Perform adaptive maintenance	Adaptive Maintenance Log
+6.6	Finalize project documentation	Final Documentation
+6.7	Turn-over project to client and close the project	Project Handover Document
+
+Phase	Milestones	Deliverables
+Phase 1 - Planning	Completion of planning stage (company established, policies set, project tools prepared,
+project plan finalized)	Full Planning Documentation (Company Profile, Logo, Mission/Vision/Goals, Org Chart, Policies, Proposal, Action Plan, WBS, Trello Board, GitHub Repo, Gantt Chart, Activity Network Diagram, Critical Path Report,
+Resource Allocation Sheet)
+Phase 2 - Analysis	Data gathered, analyzed, solution proposed, feasibility confirmed, requirements and mockups completed	Analysis Documentation (Data Reports, Feasibility Study, Requirements List, Software Specs, Features & Attributes List, Product Mockups, Phase II Report)
+Phase 3 -	System design completed	Design Documentation (System Architecture, Use Case,
+
+
+
+Design	(architecture, models,
+diagrams, UI, prototype)	Context & Data Flow Diagram, System Models, UI
+Design, Prototype, Phase III Report)
+Phase 4 - Coding	Core and extended modules developed, integrated, debugged,
+and finalized	System Source Code (All Modules), Consultant Feedback Reports, Debug Logs, Unit Testing Report, Final Code Documentation
+Phase 5 - Testing	Testing executed (alpha, beta, attributes, UAT), migration plan made,
+deployment done	Testing Documentation (Test Plan, Test Cases, Alpha & Beta Reports, UAT Report, Migration Plan, Deployment Report)
+Phase 6 - Maintenance	System maintained, updated, and officially
+closed after turnover	Maintenance Documentation (User Manual, Customer Feedback, Corrective/Perfective/Adaptive Maintenance
+Logs, Final Documentation, Project Handover Report)
+
+3.5 Gant Chartt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Chapter 4 – Project Costing
+
+
+Project Costing
+
+Project: Automotive On Call Mechanic
+Effort Cost
+Effort Cost
+Member	Hours/Day	Rate/Hour	Total Working
+Days	Total
+Hassan	8	0	116	0
+Hermino	8	0	116	0
+Moncada	8	0	116	0
+Vallecer	8	0	116	0
+Zamora	8	0	116	0
+			Total	0
+
+Hardware Cost
+
+Hardware Cost
+Item	Unit	Price/Unit	Quantity	Total
+Laptop	Set	PHP 40,000	3	PHP 120,000
+Printer	Set	PHP 2,000	1	PHP 2,000
+			Total	PHP 122,000
+
+Software Cost
+
+Software Cost
+Item	Unit	Price/Unit	Quantity	Total
+Software for Development (HTML, CSS, JS,
+PHP, MySQL)	
+License	
+FREE	
+5	
+FREE
+Software for
+Integration (API, Library, etc.)	Account/Month	PHP 300	1	PHP 300
+			Total	PHP 300
+
+Miscellaneous
+
+Miscellaneous
+Item	Total
+
+
+
+Food Allowance	PHP 20,000
+Transportation	PHP 3,000
+Documentation	PHP 2,000
+Cloud Server Subscription for a year	PHP 1,000
+Utility	PHP 4,000
+Total	PHP 30,000
+
+Overall Cost
+Expenses	Total
+Effort Cost	PHP 0
+Hardware Cost	PHP 122,000
+Software Cost	PHP 300
+Miscellaneous	PHP 30,000
+Total	PHP 152,200
+
+Return-on-Investment (ROI)
+
+Development Cost
+Type of Cost	Year	Total
+	2025 - 2026	2027	2028	2029	
+Salary	PHP 0.00	0	0	0	PHP 0.00
+Hardware	PHP 122,000	0	0	0	PHP 122,000
+Software	PHP 0.00	0	0	0	PHP 0.00
+Miscellaneous	PHP 30,000	0	0	0	PHP 30,000
+Total	PHP 152,200	0	0	0	PHP 152,200
+
+Operational Cost
+Type of Cost	Year	Total
+	2026	2027	2028	2029	
+Maintenance	5,000	PHP 6,000	PHP 7,000	PHP 8,000	PHP 26,000
+Repairs	0	PHP 3,000	PHP 5,000	PHP 6,000	PHP 14,000
+Upgrades	0	PHP 5,000	PHP 8,000	PHP 12,000	PHP 25,000
+Utility	PHP 3,000	PHP 5,000	PHP 6,000	PHP 7,000	PHP 21,000
+Total	PHP 8,000	PHP 19,000	PHP 26,000	PHP 33,000	PHP 86,000
+
+Benefits
+Type of
+Benefits	Year	Total
+	2025	2026	2027	2028	
+Reduce Office
+Supplies	0	PHP 25,000	PHP 35,000	PHP 40,000	PHP 100,000
+Increase Sales	0	PHP 30,000	PHP 55,000	PHP 75,000	PHP 160,000
+Reduce Wages	0	PHP 8,000	PHP 9,000	PHP 12,000	PHP 29,000
+
+
+
+Total	0	PHP 63,000	PHP 99,000	PHP 127,000	PHP 289,000
+
+ROI = (benefits-(total cost))/total cost x 100
+ROI = (benefits-(development + operational))/total cost x 100
+ROI = ( 289,000 – (152,200 + 86,000))/ 238,200 x 100
+ROI = (289,000 – 238,200)/238,200 x 100 
+ROI = 50,800/238,200 x 100
+ROI = 0.2133 x 100
+ROI = 21.33% in 3 years after the development Project resulted to positive ROI.
+
+
+
+Intangible Benefits
+
+
+Improved customer ease and convenience
+Enhanced road safety
+Increased accessibility to job opportunities
+Stronger client relationships and trust
+Culture of innovation and continuous growth
+
+Professional reputation
+a.Cultural
+
+The company, Veyzion Technologies, is built on a specific set of values, work ethics, and policies that define its organizational culture.
+
+The overall culture is one of innovation, professionalism, and accountability, driven by a forward-thinking mindset and a commitment to quality. It promotes adaptability and continuous growth to succeed in an ever-evolving digital landscape.
+Success Factors:
+a.Adherence to Work Ethics
+b.Accountability for Delays
+c.Commitment to Quality
+d.Professional Conduct
+e.Team Stability
+
+b.Legal
+
+Legal factors primarily concern the company's formal establishment, adherence to contractual obligations, and fulfillment of system security requirements. The project operates under a formal Contract of Agreement, wherein all members commit to following the rules, regulations, policies, and penalties established by Veyzion Company. Most of the development software—such as HTML, CSS, JavaScript, PHP, and MySQL—is free or open source, which simplifies licensing concerns. Additionally, the company upholds a mandate to deliver software solutions that are secure, efficient, and reliable.
+Success Factors:
+
+
+a.Agreement enforcement by all members is required.
+b.Financial transactions must be properly documented for transparency
+c.Project deliverables must align with the client agreement.
+d.Final product must ensure secure system delivery.
+
+
+
+
+4.  Feasibility Analysis Matrix
+
+
+Feasibility Criteria	
+Weight	LMS Digital Education (Moodle)	
+New Development	Paid/ Subscription- Based
+
+Operational	
+30%	Fully supports LMS requirements	Fully supports LMS requirements	Most features support LMS requirements
+	70	100	90
+Technical	
+10%	Comfortable in setting up from scratch	Comfortable in setting up from scratch	Vendor dependent
+	100	100	100
+
+Economic	
+30%	Cost for own server, domain, storage	Cost for own server, domain, storage	Expensive, cost per user
+		80	80	40
+Schedule	30%	Need asap, less than 3 months	Take several years, 1-2 years	Weeks to 1 month
+	80	60	90
+Ranking	100%	79.0	82.0	76.0
+
+
+
+
+Chapter 5- Project Feasibility
+
+Mobile Based-On-Call Mechanic and Motorcycle Parts and Services Management System  With GPS  integration
+Candidate Solution Matrix
+Characteristics	Open Source	Customized App (Proposed System)	Paid/Subscription-Based
+Portion of System	Booking platform	On-Call Mechanic Management System	3rd party ride-hailing services
+Benefits	Quick setup but limited features	Customizable, fits local needs	Ready-made but costly
+Server	Shared hosting	Cloud or self-hosted	Vendor managed
+Software Tools	WordPress plugins	Flutter/React Native, Firebase	Vendor tech stack
+Application Software	Limited plugin features	Fully functional app	Proprietary
+Method of Data Processing	Real-time	Real-time	Real-time
+Output Devices	Mobile	Mobile	Mobile
+Input Devices	Mobile touch	Mobile touch	Mobile touch
+Storage Devices	Self-hosted DB	Self-hosted DB	Vendor controlled
+Customization	Limited	Full	Very limited
+Scalability	Medium	High	Vendor-limited
+
+
+
+Technology Gap Analysis
+Feature/Characteristics	Customized App	Open Source	Paid
+Ease of Use	4/5	3/5	5/5
+Performance	5/5	3/5	5/5
+Customizable	Yes	Limited	No
+Real-time tracking	Yes (GPS)	No	Yes
+Service booking	Yes	Limited	Yes
+Payment integration	Cash on Delivery	Cash on Delivery	Vendor rules
+Security	Self-managed	Moderate	Vendor managed
+Reliability	High	Medium	High
+Storage	Self-hosted	Self-hosted	Vendor
+Support	Developer team	Community	Vendor support
+
+
+
+1.Feasibility Study
+Based on the intended survey and interview questions designed for both customers and mechanics, the system aims to address their expected needs and preferences.
+The survey is structured to validate that customers want faster response, clearer communication, and easier access to on-call mechanics.
+For mechanics, it focuses on improving job coordination, tracking, and minimizing miscommunication.
+The app is planned to support Cash on Delivery (COD) as the primary payment method, aligning with the project’s simplified transaction flow.
+
+
+User-friendly interface
+Real-time booking and tracking
+No complicated payment setup – COD only
+Clear service flow and faster response time
+Improved efficiency for both customers and mechanics
+
+2. Technical Feasibility
+Based on the target respondents and intended survey questions, the system is designed with the assumption that both customers and mechanics own smartphones with internet access.
+This makes developing a mobile application a highly feasible solution.
+The proposed system will be developed using modern technologies like Flutter or React Native for cross-platform support, and Firebase or MySQL for backend storage.
+Hardware Requirements:
+Smartphones for users and mechanics
+Server for database and backend
+Software Requirements:
+Flutter / React Native
+Firebase / MySQL
+GPS SDK
+
+People Resources
+Position/Role	Member	Functions and Responsibilities
+Project Manager	Evann Luke F. Moncada	Oversees the overall development of the On-Call Mechanic Management System. Ensures all tasks are completed on schedule and within the project scope. Manages communication among team members and with the client. Approves final outputs before testing and deployment.
+Quality Assurance	Ben-Aziz H. Hassan	Ensures that the application meets quality standards before release. Conducts thorough testing, identifies issues, and works with the team to resolve them. Monitors overall performance and usability of the app to guarantee a smooth user experience.
+UI/UX Designer	Krizzia May S. Vallecer	Designs the interface and ensures visual consistency across all modules. Creates mockups and prototypes to improve usability. Ensures that the design is responsive, user-friendly, and accessible.
+Archivist	Christian D. Hermino	Handles documentation throughout the system development life cycle. Ensures all reports, meeting notes, code changes, and test results are properly recorded and organized. Assists in maintaining version control and project records to support a smooth development and deployment process.
+Developer	Renan F. Zamora	Develops and codes the core modules of the system, including booking, mechanic assignment, and GPS features. Ensures proper integration of all components. Conducts debugging and optimization for a stable and efficient application.
+
+3. Schedule Feasibility
+Stages of the Implementation of the On-Call Mechanic Management System
+Stage 1: Planning	• Company setup and logo
+• Mission, vision, and goals formulation
+• Organizational structure and policies
+• Action plan, milestones, WBS, Gantt chart
+Stage 2: Analysis	• Data collection
+• Feasibility study
+• Requirements (hardware, software, network, database)
+• Features, attributes, mockups
+Stage 3: Design	• System architecture and design
+• Business use case and context DFD
+• ERD/UML system model
+• UI mockups and prototype
+Stage 4: Coding	• System development
+• Debugging and unit testing
+• Midterm defense and refinement
+• Final coding and user guide
+Stage 5: Testing and Deployment	• Test plan and test cases
+• Alpha and beta testing
+• Error fixes and UAT
+• Migration and deployment
+Stage 6: Maintenance and Project Closure	• User manual completion
+• Client feedback
+• Corrective, perfective, adaptive maintenance
+• Final documentation
+
+
+Stages of the Implementation of the Mobile-Based On-Call Mechanic and Motorcycle Parts and Services Management System with GPS Integration
+
+The development of the On-Call Mechanic Management System will follow six (6) stages based on the team’s workflow and action plan. Each stage contains specific tasks that guide the team from the initial planning to the final maintenance and turnover of the system.
+
+Stage 1: Planning
+This stage focuses on establishing the project foundation, company structure, and documentation required to begin the system development process.
+Phase 1 – Company Setup and Logo
+This phase involves creating the company profile and designing the official logo that represents its identity and service brand.
+Phase 2 – Mission, Vision, and Goals Formulation
+The team defines the mission, vision, and objectives of the project to serve as guiding principles throughout system development.
+Phase 3 – Organizational Structure and Policies
+This phase establishes the company’s organizational structure, roles, and responsibilities. Policies and procedures are formulated to maintain accountability and work efficiency.
+Phase 4 – Action Plan, Milestones, WBS, and Gantt Chart
+The team prepares an action plan and project milestones, creates a Work Breakdown Structure (WBS), and develops a Gantt chart to visualize the schedule and dependencies.
+
+Stage 2: Analysis
+This stage involves gathering and analyzing relevant data to define the system’s requirements and assess its feasibility.
+Phase 1 – Data Collection
+The team gathers data from target users and clients through surveys and interviews to understand current challenges in requesting mechanic services.
+Phase 2 – Feasibility Study
+A detailed feasibility analysis is conducted to evaluate operational, technical, and economic factors influencing the system’s success.
+Phase 3 – Requirements (Hardware, Software, Network, Database)
+This phase identifies the essential hardware, software, network, and database requirements needed for developing and running the system efficiently.
+Phase 4 – Features, Attributes, and Mockups
+The team defines the core features and functional attributes of the system and creates visual mockups to represent its design and workflow.
+Stage 3: Design 
+This stage focuses on designing the system’s structure, workflow, and user interface based on the gathered requirements.
+Phase 1 – System Architecture and Design
+The team creates the architecture diagram showing how different modules interact and how the system operates as a whole.
+Phase 2 – Business Use Case and Context DFD
+Business use cases and context-level Data Flow Diagrams (DFD) are developed to represent processes, inputs, and outputs within the system.
+Phase 3 – ERD/UML System Model
+Entity Relationship Diagrams (ERD) and Unified Modeling Language (UML) models are created to illustrate database design and system components.
+Phase 4 – UI Mockups and Prototype
+User Interface (UI) mockups and prototypes are designed to simulate how users interact with the system, focusing on functionality, accessibility, and usability.
+
+Stage 4: Coding
+This stage covers the actual development and integration of all system modules.
+Phase 1 – System Development
+The development team codes each system module, including mechanic booking, service tracking, and GPS location integration.
+Phase 2 – Debugging and Unit Testing
+Developers conduct module-level testing to detect and resolve bugs or logical errors in the system.
+Phase 3 – Midterm Defense and Refinement
+The system is presented for evaluation and feedback, allowing the team to refine its functionality and improve performance.
+Phase 4 – Final Coding and User Guide
+All system modules are finalized and integrated. A user guide is created to assist future users in understanding the system’s features and operation.Stage 5: Testing and Deployment
+Stage 5: Testing and Deployment
+This stage ensures that the system performs effectively and meets the client’s expectations before deployment.
+Phase 1 – Test Plan and Test Cases
+The team develops a comprehensive test plan and specific test cases to evaluate each function of the system.
+Phase 2 – Alpha and Beta Testing
+Initial testing is conducted by the development team (Alpha) followed by user testing (Beta) to validate performance and usability.
+Phase 3 – Error Fixes and User Acceptance Testing (UAT)
+Errors found during the tests are corrected, and the system undergoes User Acceptance Testing to ensure readiness for deployment.
+Phase 4 – Migration and Deployment
+The system is deployed to the live environment and made accessible to clients and users.
+
+Stage 6: Maintenance and Project Closure
+This final stage focuses on maintaining, enhancing, and finalizing documentation for the system after deployment.
+Phase 1 – User Manual Completion
+The team completes the system’s user manual and support documents for client reference.
+Phase 2 – Client Feedback
+Feedback is gathered from users and the client to assess performance, reliability, and satisfaction.
+Phase 3 – Corrective, Perfective, and Adaptive Maintenance
+Maintenance activities are conducted to fix issues (corrective), improve performance (perfective), and adapt to new requirements or technologies (adaptive).
+Phase 4 – Final Documentation and Project Handover
+All project documents are finalized, and the system is officially turned over to the client, marking the completion of the project lifecycle.
+
+PROJECT DURATION: 10 months
+
