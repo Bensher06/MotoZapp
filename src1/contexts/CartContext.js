@@ -51,12 +51,15 @@ export function CartProvider({ children }) {
   }, [fetchCart]);
 
   const addToCart = async (product, quantity = 1) => {
+    let newQuantity = quantity;
+    
     // Update local state immediately for responsiveness
     setItems((prev) => {
       const existing = prev.find((i) => i.id === product.id);
       if (existing) {
+        newQuantity = existing.quantity + quantity;
         return prev.map((i) =>
-          i.id === product.id ? { ...i, quantity: i.quantity + quantity } : i,
+          i.id === product.id ? { ...i, quantity: newQuantity } : i,
         );
       }
       return [...prev, { ...product, quantity }];
@@ -65,9 +68,6 @@ export function CartProvider({ children }) {
     // Sync with Supabase if user is logged in
     if (user?.email) {
       try {
-        const existingItem = items.find(i => i.id === product.id);
-        const newQuantity = existingItem ? existingItem.quantity + quantity : quantity;
-        
         await upsertCartItem({
           customer_email: user.email,
           product_id: product.id,
@@ -91,31 +91,35 @@ export function CartProvider({ children }) {
       return removeFromCart(productId);
     }
 
-    // Update local state
-    setItems((prev) =>
-      prev.map((i) =>
-        i.id === productId ? { ...i, quantity: newQuantity } : i
-      )
-    );
+    let itemData = null;
+
+    // Update local state and capture item data
+    setItems((prev) => {
+      const item = prev.find(i => i.id === productId);
+      if (item) {
+        itemData = { ...item, quantity: newQuantity };
+        return prev.map((i) =>
+          i.id === productId ? { ...i, quantity: newQuantity } : i
+        );
+      }
+      return prev;
+    });
 
     // Sync with Supabase
-    if (user?.email) {
+    if (user?.email && itemData) {
       try {
-        const item = items.find(i => i.id === productId);
-        if (item) {
-          await upsertCartItem({
-            customer_email: user.email,
-            product_id: productId,
-            product_name: item.name,
-            product_price: item.price,
-            product_image: item.image,
-            shop_id: item.shopId,
-            shop_name: item.shopName,
-            brand: item.brand,
-            category: item.category,
-            quantity: newQuantity,
-          });
-        }
+        await upsertCartItem({
+          customer_email: user.email,
+          product_id: productId,
+          product_name: itemData.name,
+          product_price: itemData.price,
+          product_image: itemData.image,
+          shop_id: itemData.shopId,
+          shop_name: itemData.shopName,
+          brand: itemData.brand,
+          category: itemData.category,
+          quantity: newQuantity,
+        });
       } catch (error) {
         console.warn('Failed to update cart item quantity:', error);
       }

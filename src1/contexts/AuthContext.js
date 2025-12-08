@@ -48,19 +48,32 @@ export function AuthProvider({ children }) {
       throw new Error('INVALID_CREDENTIALS');
     }
 
-    // Check if profile setup is complete based on required fields
-    // Required: firstName, lastName, phone, address (or region/province/city/barangay), vehicle_brand
-    const hasName = row.firstName && row.lastName;
-    const hasPhone = !!row.phone;
-    const hasAddress = !!(row.address || (row.region && row.province && row.city && row.barangay));
-    const hasVehicle = !!(row.vehicle_brand || row.vehicle);
+    // Check needs_setup from database first (most reliable)
+    // If needs_setup is explicitly set to false in DB, use that
+    // Otherwise, calculate based on required fields
+    let needsSetup = true;
     
-    // Profile is complete if all required fields are filled
-    const needsSetup = !(hasName && hasPhone && hasAddress && hasVehicle);
+    if (row.needs_setup === false || row.needsSetup === false) {
+      // Database explicitly says profile is complete
+      needsSetup = false;
+    } else {
+      // Check if profile setup is complete based on required fields
+      // Required: firstName, lastName, phone, address (or region/province/city/barangay), vehicle_brand
+      const hasName = (row.firstName && row.lastName) || (row.first_name && row.last_name);
+      const hasPhone = !!row.phone;
+      const hasAddress = !!(row.address || (row.region && row.province && row.city && row.barangay));
+      const hasVehicle = !!(row.vehicle_brand || row.vehicle);
+      
+      // Profile is complete if all required fields are filled
+      needsSetup = !(hasName && hasPhone && hasAddress && hasVehicle);
+    }
 
     await persistUser({
       email: row.email,
       fullName: row.full_name || null,
+      firstName: row.firstName || row.first_name || null,
+      middleInitial: row.middleInitial || row.middle_initial || null,
+      lastName: row.lastName || row.last_name || null,
       phone: row.phone || null,
       vehicle: row.vehicle || null,
       needsSetup,
@@ -73,9 +86,13 @@ export function AuthProvider({ children }) {
 
     await persistUser({ email, needsSetup: true });
 
-    // Create initial customer profile in Supabase
+    // Create initial customer profile in Supabase with needs_setup = true
     try {
-      await insertCustomerProfile({ email, password });
+      await insertCustomerProfile({ 
+        email, 
+        password,
+        needs_setup: true, // Explicitly set to true for new accounts
+      });
     } catch (e) {
       console.warn('Failed to create customer profile in Supabase', e);
     }
@@ -89,28 +106,30 @@ export function AuthProvider({ children }) {
       throw new Error('EMAIL_REQUIRED');
     }
 
-    // Build update object with only existing columns in the profiles table
+    // Build update object with snake_case column names for database
     const updates = {
       // Full name (for backward compatibility)
       full_name: profileData.fullName || null,
-      // Individual name fields (if columns exist)
-      firstName: profileData.firstName || null,
-      middleInitial: profileData.middleInitial || null,
-      lastName: profileData.lastName || null,
+      // Individual name fields (use snake_case for database)
+      first_name: profileData.firstName || null,
+      middle_initial: profileData.middleInitial || null,
+      last_name: profileData.lastName || null,
       // Contact
       phone: profileData.phone || null,
-      // Address - complete and individual fields (if columns exist)
+      // Address - complete and individual fields
       address: profileData.address || null,
       region: profileData.region || null,
       province: profileData.province || null,
       city: profileData.city || null,
       barangay: profileData.barangay || null,
       street_address: profileData.street_address || null,
-      // Vehicle - complete and individual fields (if columns exist)
+      // Vehicle - complete and individual fields
       vehicle: profileData.vehicle || null,
       vehicle_brand: profileData.vehicle_brand || null,
       vehicle_model: profileData.vehicle_model || null,
       vehicle_year: profileData.vehicle_year || null,
+      // Mark profile as complete - this is critical!
+      needs_setup: false,
     };
 
     // Log what we're sending for debugging
@@ -130,11 +149,26 @@ export function AuthProvider({ children }) {
     // Mark profile as completed so future logins skip the setup screen
     await AsyncStorage.setItem('motozapp-profile-complete', 'true');
 
-    // Update local user state
+    // Update local user state with all profile data
     await persistUser({
       ...(user || {}),
-      ...profileData,
-      needsSetup: false,
+      email: email,
+      fullName: profileData.fullName || null,
+      firstName: profileData.firstName || null,
+      middleInitial: profileData.middleInitial || null,
+      lastName: profileData.lastName || null,
+      phone: profileData.phone || null,
+      address: profileData.address || null,
+      region: profileData.region || null,
+      province: profileData.province || null,
+      city: profileData.city || null,
+      barangay: profileData.barangay || null,
+      streetAddress: profileData.street_address || null,
+      vehicle: profileData.vehicle || null,
+      vehicleBrand: profileData.vehicle_brand || null,
+      vehicleModel: profileData.vehicle_model || null,
+      vehicleYear: profileData.vehicle_year || null,
+      needsSetup: false, // Profile is now complete
     });
   };
 
